@@ -81,7 +81,7 @@ export default function DeckCard({
             <div key={prisoner.name} className="flex items-center gap-2 px-2.5 py-2 bg-white dark:bg-[#12121a]">
               {/* Prisoner name badge */}
               <span
-                className="text-[10px] font-bold text-white px-1.5 py-0.5 rounded flex-shrink-0 min-w-[52px] text-center leading-tight"
+                className="text-[10px] font-bold text-white px-1.5 py-0.5 rounded flex-shrink-0 w-[68px] min-w-[68px] text-center leading-tight"
                 style={{ backgroundColor: prisoner.bg }}
               >
                 {prisoner.name}

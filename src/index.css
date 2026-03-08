@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    @apply bg-stone-100 text-stone-900 dark:bg-[#0a0a0f] dark:text-stone-100;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  select option {
+    @apply bg-stone-100 dark:bg-[#1a1a26];
+  }
+}
+
+@layer utilities {
+  .font-orbitron { font-family: 'Orbitron', monospace; }
+  .scrollbar-thin::-webkit-scrollbar { width: 4px; height: 4px; }
+  .scrollbar-thin::-webkit-scrollbar-track { @apply bg-transparent; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { @apply bg-stone-400 dark:bg-stone-600 rounded-full; }
+}

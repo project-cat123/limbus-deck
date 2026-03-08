@@ -18,6 +18,7 @@ function AppInner({ user }: { user: User }) {
   const {
     decks, loading,
     isOwned, ownedByPrisoner, toggleOwned,
+    selectAllByPrisoner, deselectAllByPrisoner,
     addDeck, removeDeck, renameDeck, reorderDecks, updateSlot,
   } = useGameData(user.id)
 
@@ -50,7 +51,12 @@ function AppInner({ user }: { user: User }) {
       </div>
 
       {page === 'personas' && (
-        <PrisonerGrid isOwned={isOwned} toggleOwned={toggleOwned} />
+        <PrisonerGrid
+          isOwned={isOwned}
+          toggleOwned={toggleOwned}
+          selectAllByPrisoner={selectAllByPrisoner}
+          deselectAllByPrisoner={deselectAllByPrisoner}
+        />
       )}
 
       {page === 'decks' && (
@@ -139,3 +145,4 @@ export default function App() {
     </div>
   )
 }
+
